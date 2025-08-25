@@ -19,8 +19,6 @@
 
 - **mathlib.bc** - содержит математические константы и функции:
   - Константы: π (pi), e, φ (phi), √2 (sqrt2)
-  - Тригонометрические функции: sin, cos, tan, asin, acos, atan
-  - Другие функции: sqrt, ln, log10, exp, factorial, power
 
 ### Утилиты
 
