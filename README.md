@@ -1,65 +1,24 @@
-## Обзор
+# Documentation
 
-Каталог `~/.bc` содержит конфигурационные файлы и утилиты для расширенной работы с утилитой `bc` (Basic Calculator). Эти файлы упрощают преобразование между системами счисления и предоставляют доступ к математическим функциям.
+Choose your language:
+- [English](README.en.md)
+- [Русский](README.ru.md)
 
-## Файлы конфигурации
+---
 
-### Файлы преобразования систем счисления
+This directory contains configuration files and utilities for enhanced usage of the `bc` (Basic Calculator) utility. These resources simplify conversions between number systems and provide access to mathematical functions.
 
-- **dec2hex** - преобразование из десятичной в шестнадцатеричную систему
-- **dec2bin** - преобразование из десятичной в двоичную систему
-- **hex2dec** - преобразование из шестнадцатеричной в десятичную систему
-- **bin2dec** - преобразование из двоичной в десятичную систему
-- **hex2bin** - преобразование из шестнадцатеричной в двоичную систему
-- **bin2hex** - преобразование из двоичной в шестнадцатеричную систему
+## Quick Start
 
-Каждый файл содержит соответствующие настройки `ibase` и `obase` для автоматической конфигурации `bc`.
-
-### Математическая библиотека
-
-- **mathlib.bc** - содержит математические константы и функции:
-  - Константы: π (pi), e, φ (phi), √2 (sqrt2)
-
-### Утилиты
-
-- **setup_aliases.sh** - скрипт для добавления алиасов в файл `.bashrc`
-
-## Установка
-
-
-1. Добавьте алиасы в ваш `.bashrc`:
+1. Add aliases to your shell configuration:
    ```bash
    ~/.bc/setup_aliases.sh
-   ```
-
-2. Примените изменения:
-   ```bash
    source ~/.bashrc
    ```
 
-## Использование
+2. Use the conversion utilities:
+   ```bash
+   bc           # Launch bc with mathematical functions
+   ```
 
-### Интерактивный режим
-
-```bash
-dec2hex    # Запуск bc с настройками для преобразования dec→hex
-dec2bin    # Запуск bc с настройками для преобразования dec→bin
-# и т.д.
-```
-
-В интерактивном режиме вводите числа для преобразования, завершение - `quit` или Ctrl+D.
-
-### Математические функции
-
-```bash
-bc    # Запуск bc с математической библиотекой
-```
-
-В интерактивном режиме доступны:
-- Константы: `pi`, `e`, `phi`, `sqrt2`
-
-Быстрый доступ к константам:
-```bash
-pi    # Выведет: 3.1415926535
-e     # Выведет: 2.7182818284
-```
+Select your preferred language above for complete documentation.
